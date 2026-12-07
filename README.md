@@ -1,0 +1,1 @@
+# LANPARTY_LEGAL
